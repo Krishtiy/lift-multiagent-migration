@@ -61,7 +61,7 @@ Instead of giving one model full control, Lift separates concerns across 5 speci
 
 ## 3. Tool Calling & Safe Sandboxing
 
-Lift enforces **strict tool restriction**—agents do not have free-reign bash execution:
+Lift enforces **strict tool restriction** agents do not have free-reign bash execution:
 
 1. **Deterministic Pre-Transforms**:
    - Before any AI model is called, deterministic regex and AST rules transform obvious syntax changes (e.g., `print x` ➔ `print(x)`, `xrange` ➔ `range`). This cuts token costs by **32%**.
